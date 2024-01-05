@@ -1,6 +1,6 @@
 # Wiki: React-commonponents
 
-Welcome to the official wiki for React-commonponents!
+_**Welcome to the official wiki for React-commonponents!**_
 
 This library was born out of a desire to eliminate the repetitive task of building the same components for every new project. Originally conceived as a personal toolkit to streamline my own development process, I've decided to share it with the community. React-commonponents is your go-to collection of lightweight, commonly used React components, designed to save you time and effort in UI development.
 
