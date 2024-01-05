@@ -6,7 +6,7 @@ This library was born out of a desire to eliminate the repetitive task of buildi
 
 
 Table of Contents
-[Overview](https://github.com/CEMcode404/react-commonponents/wiki/Home/)
+[Overview](https://github.com/CEMcode404/react-commonponents/wiki#overview)
 [Installation](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#installation)
 [Usage](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#usage)
 [Button](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#button)
@@ -20,7 +20,7 @@ Table of Contents
 [Contributing](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#contributing)
 [License](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#license)
 
-## Why React-commonponents?
+## [Why React-commonponents?](#overview)
 
 **Avoid Repetition**: Tired of building the same components over and over again? React-commonponents exists to break the cycle, offering a diverse set of React components that you can easily integrate into your projects.
 
