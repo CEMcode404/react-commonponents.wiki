@@ -1,4 +1,4 @@
-# Components Properties
+# Component Properties
 <br>
 
 
