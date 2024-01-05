@@ -4,23 +4,7 @@ _**Welcome to the official wiki for React-commonponents!**_
 
 This library was born out of a desire to eliminate the repetitive task of building the same components for every new project. Originally conceived as a personal toolkit to streamline my own development process, I've decided to share it with the community. React-commonponents is your go-to collection of lightweight, commonly used React components, designed to save you time and effort in UI development.
 
-
-Table of Contents
-[Overview](https://github.com/CEMcode404/react-commonponents/wiki#overview)
-[Installation](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#installation)
-[Usage](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#usage)
-[Button](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#button)
-[Input](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#input)
-[Modal](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#modal)
-[Navigation Bar](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#navigation-bar)
-[and more...](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#and-more)
-[Customization](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#customization)
-[Responsive Design](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#responsive-design)
-[Documentation](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#documentation)
-[Contributing](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#contributing)
-[License](https://chat.openai.com/c/f567557d-ba69-4f15-9e6f-97c4ade29a8c#license)
-
-## [Why React-commonponents?](#overview)
+## Why React-commonponents?
 
 **Avoid Repetition**: Tired of building the same components over and over again? React-commonponents exists to break the cycle, offering a diverse set of React components that you can easily integrate into your projects.
 
