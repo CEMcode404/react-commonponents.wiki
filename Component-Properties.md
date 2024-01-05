@@ -1,5 +1,5 @@
-Welcome to the react-commonponents wiki!
-
+# Components Properties
+<br>
 
 
 | Components    | Properties            | Type/Value               |  Description                                                    | 
