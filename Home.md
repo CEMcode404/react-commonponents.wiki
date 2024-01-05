@@ -6,25 +6,25 @@ This library was born out of a desire to eliminate the repetitive task of buildi
 
 ## Why React-commonponents?
 
-**Avoid Repetition**: Tired of building the same components over and over again? [Your Package Name] exists to break the cycle, offering a diverse set of React components that you can easily integrate into your projects.
+**Avoid Repetition**: Tired of building the same components over and over again? React-commonponents exists to break the cycle, offering a diverse set of React components that you can easily integrate into your projects.
 
-**Personal Library, Shared**: Initially developed as my personal React library, I've decided to open-source [Your Package Name] to empower fellow developers. Feel free to use it in your React projects, and let it be a time-saving companion in your coding journey.
+**Personal Library, Shared**: Initially developed as my personal React library, I've decided to open-source React-commonponents to empower fellow developers. Feel free to use it in your React projects, and let it be a time-saving companion in your coding journey.
 
-### Common Components, Continuous Growth:
+## Common Components, Continuous Growth:
 
-**Battle-Tested Selection**: [Your Package Name] includes React components that I have personally used and encountered in various projects. These are battle-tested elements that have proven their value in real-world applications.
+**Battle-Tested Selection**: React-commonponents includes React components that I have personally used and encountered in various projects. These are battle-tested elements that have proven their value in real-world applications.
 
-**Ongoing Development**: As my journey in React development continues, I'll be actively adding more components to [Your Package Name]. Expect regular updates and expansions to keep pace with evolving best practices and emerging UI trends.
+**Ongoing Development**: As my journey in React development continues, I'll be actively adding more components to React-commonponents. Expect regular updates and expansions to keep pace with evolving best practices and emerging UI trends.
 
-### What to Expect:
+## What to Expect:
 
-**Lightweight Design**: [Your Package Name] React components are crafted to be lightweight, ensuring optimal performance and faster load times for your web applications.
+**Lightweight Design**: React-commonponents React components are crafted to be lightweight, ensuring optimal performance and faster load times for your web applications.
 
 **Commonly Used Components**: From buttons and input fields to modals and navigation bars, find the React components you commonly need, all in one place.
 
 **Easy Customization**: Tailor React components to match your project's visual style effortlessly, and say goodbye to one-size-fits-all solutions.
 
-Explore the documentation and start using [Your Package Name] today. It's my hope that this React library makes your development process more enjoyable and efficient. Feel free to contribute and enhance it further!
+Explore the documentation and start using React-commonponents today. It's my hope that this React library makes your development process more enjoyable and efficient. Feel free to contribute and enhance it further!
 
 Happy coding! 🚀
 
