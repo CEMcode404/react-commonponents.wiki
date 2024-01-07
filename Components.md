@@ -7,9 +7,20 @@ The carousel exhibits a horizontal display of its child elements, continuously l
 Example: 
 
 ```
+import { Carousel } from "react-commonponents";
+
 function MyLogos() {
 
+  return <div>
+    <Carousel>
+       <img src="http://www.example.com/logo1" alt="logo 1"/>
+       <img src="http://www.example.com/logo2" alt="logo 2"/>
+       <img src="http://www.example.com/logo3" alt="logo 3"/>
+    </Carousel>
+  </div>
 }
+
+export default MyLogos;
 ```
 
 ## Dialog
@@ -19,9 +30,27 @@ This dialog component represents an upgraded iteration of the native HTML Dialog
 Example:
 
 ```
-function Notification() {
+import { Dialog } from "react-commonponents";
+import { useState } from "react";
 
+function MovieCard() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <div>
+      <h2> Movie Title </h2>
+      <p>Subtitle</p>
+      <img src="http://example.com/movie" alt="sample movie" />
+      <button onClick={() => setIsOpen(true)}>See More Information</button>
+
+      <Dialog isOpen={isOpen} backDropClickCallBack={() => setIsOpen(false)}>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+      </Dialog>
+    </div>
+  );
 }
+
+export default MovieCard;
 ```
 
 ## Dropdown
@@ -31,9 +60,33 @@ The dropdown component features a smooth hiding animation that vertically descen
 Example:
 
 ```
-function Question() {
+import { Dropdown } from "react-commonponents";
+import { useState } from "react";
 
+interface PostProps {
+  post: string;
+  user: string;
 }
+
+function Post({ post, user }: PostProps) {
+  const [isHidden, setIsHidden] = useState(true);
+
+  return (
+    <div>
+      <p>{user}</p>
+      <p>{post}</p>
+      <button onClick={() => setIsHidden(!isHidden)}>
+        {isHidden ? "Show Translation" : "Hide translation"}
+      </button>
+      <Dropdown isHidden={isHidden}>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis,
+        sequi?
+      </Dropdown>
+    </div>
+  );
+}
+
+export default Post;
 ```
 ## ImageViewer
 
@@ -45,9 +98,27 @@ Additionally, the ImageViewer incorporates a close button, which, when clicked, 
 Example:
 
 ```
-function Images() {
+import { ImageViewer } from "react-commonponents";
+import { useState } from "react";
+import sampleImg from "/assets/images";
 
+function Gallery() {
+  const [isOpen, setIsOpen] = useState(false);
+  const imageSrcs = [sampleImg, "https://example.com/sampleImage"]; //you can use either a link or imported images
+
+  return (
+    <div>
+      <button onClick={() => setIsOpen(true)}>Show Images</button>
+      <ImageViewer
+        imgSrcs={imageSrcs}
+        isOpen={isOpen}
+        onClose={() => setIsOpen(false)}
+      />
+    </div>
+  );
 }
+
+export default Gallery;
 ```
 
 ## InView
@@ -57,9 +128,24 @@ The InView component serves as a wrapper for the native JavaScript Intersection 
 Example:
 
 ```
-function ChangeColor() {
+import { InView } from "react-commonponents";
 
+function MovieCard() {
+  //color the movie card red if it intersects with the viewport
+  return (
+    <InView>
+      {({ inView }) => (
+        <div style={inView ? { backgroundColor: "red" } : {}}>
+          <h2>Title</h2>
+          <p>Subtitle</p>
+          <img src="https://example.com/movieImg" alt="the movie image" />
+        </div>
+      )}
+    </InView>
+  );
 }
+
+export default MovieCard;
 ```
 
 ## Pagination
@@ -71,9 +157,30 @@ Moreover, the component offers the flexibility to set a footer element using the
 Example:
 
 ```
-function Movies() {
+import { Pagination } from "react-commonponents";
 
+function ReviewForm() {
+   return //detailed reviewForm
 }
+
+function ReviewCard() {
+   return //detailed reviewCard
+}
+
+function Reviews() {
+  return (
+    <div>
+      <Pagination insertFooterElement={<ReviewForm />}>
+        <ReviewCard />
+        <ReviewCard />
+        <ReviewCard />
+        <ReviewCard />
+      </Pagination>
+    </div>
+  );
+}
+
+export default Reviews;
 ```
 
 ## SearchBar
@@ -99,9 +206,63 @@ In summary, the SearchBar provides a comprehensive solution for advanced search 
 Example:
 
 ```
-function MovieFinder() {
+import { SearchBar } from "react-commonponents";
 
+interface Movie {
+  alt: string;
+  imgSrc: string;
+  title: string;
+  subtitle: string;
 }
+
+function NavBar() {
+  function fetchMovies() {
+    //returns an array of movies
+  }
+
+  return (
+    <nav>
+      <p>Home</p>
+      <p>About us</p>
+      <p>Sponsors</p>
+      <SearchBar<Movie>
+        formatFunc={({ alt, imgSrc, title, subtitle }) => (
+          <div>
+            <h2>{title}</h2>
+            <p>{subtitle}</p>
+            <img src={imgSrc} alt={alt} />
+          </div>
+        )}
+        id="movieSearchBar"
+        onChange={({ inputValue, resolveCallback, waitForCallback }) => {
+          fetchMovies().then((movies) => {
+            resolveCallback(movies);
+          });
+
+          return waitForCallback();
+        }}
+      />
+    </nav>
+  );
+}
+
+export default NavBar;
+```
+
+The onChange prop also supports async/await.
+
+```
+ <SearchBar<Movie>
+   formatFunc={({ alt, imgSrc, title, subtitle }) => (
+      <div>
+        <h2>{title}</h2>
+        <p>{subtitle}</p>
+        <img src={imgSrc} alt={alt} />
+       </div>
+    )}
+    id="movieSearchBar"
+    onChange={async () => await fetchMovies()} 
+  />
 ```
 
 ## Slider
@@ -111,9 +272,28 @@ The Slider component is designed to create a horizontal slider from the children
 Example:
 
 ```
-function MyProducts() {
+import { Slider } from "react-commonponents";
 
+function BookCard {
+    return //insert detailed book card component
 }
+
+function Library() {
+  return (
+    <div>
+     <Slider>
+      <BookCard />
+      <BookCard />
+      <BookCard />
+      <BookCard />
+     </Slider>
+    </div>
+  );
+}
+
+export default Library;
 ```
+
+Each component has specific props that can be utilized for customization and interaction. Please refer to [Component Properties section](https://github.com/CEMcode404/react-commonponents/wiki/Component-Properties) for comprehensive details on the available props for each component.
 
 
