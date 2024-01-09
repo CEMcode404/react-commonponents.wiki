@@ -22,6 +22,7 @@ function MyLogos() {
 
 export default MyLogos;
 ```
+Please note that for the carousel, it's essential to use a block container with a stable width. If the carousel is in its default state, where it has a width of 100%, consider directly assigning a fixed block width to ensure that the container's width remains stable and doesn't change based on properties like display flex, which may depend on the widths of its contents. This precaution is taken to prevent the carousel from toggling the scroll animation on and off endlessly, ensuring a more stable and controlled user experience.
 
 ## Dialog
 
