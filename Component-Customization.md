@@ -9,28 +9,45 @@ The primary approach for customizing the component is by overriding its styling 
 It's crucial to refrain from using classnames directly in CSS selectors. The package employs CSS modules, adding hashes to classnames that dynamically change when the CSS file is modified.
 
 **Use Browsers Developer Tools:**
-Due to the use of CSS modules, it is recommended to leverage browser developer tools to inspect and identify specific elements. This ensures a precise understanding of the structure.
+It is recommended to leverage browser developer tools to inspect and identify specific elements. This ensures a precise understanding of the structure.
 
 **Enhanced Customization with className Prop:**
-To facilitate targeted styling, the className prop has been introduced. This prop aids in customization by allowing you to specify components without being affected by the dynamic changes in classnames.
+To facilitate targeted styling, the className prop has been introduced. This prop aids in customization by allowing you to specify elements without being affected by the dynamic changes in classnames.
 
 Example:
 
 ```
+// in this example we will change the page numbers background color to red
+// for context, li elements contains the page numbers
+
+//Reviews.tsx
+
 import from "review.css"
 import { Pagination } from "react-commonponents";
 
-<Pagination maxItemsPerPage={2} className="reviews">
-  <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt,sint?</p>
-  <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt,sint?</p> 
-  <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt,sint?</p>
-</Pagination>
+function Reviews() {
+  return (
+    <Pagination maxItemsPerPage={2} className="reviews">
+      <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt,sint?</p>
+      <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt,sint?</p> 
+      <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt,sint?</p>
+    </Pagination>)
+}
+
+export default Reviews;
 
 // review.css 
 
-// for context, li elements contains the page numbers
+// don't do this, as this hash classnames may undergo 
+// changes in the event of future modifications to CSS properties.
+
+.reviews ._li_5dq00_14 {
+  background-color: red; 
+} 
+
+// instead do this
+
 .reviews li {
-  // change the page numbers background color to red
   background-color: red; 
 } 
 ```
